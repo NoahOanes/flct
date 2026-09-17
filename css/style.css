@@ -47,17 +47,11 @@
             align-items: center;
         }
         
-        header div h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: #4d80a2;
-            margin: 0;
-        }
-        
         nav ul {
             display: flex;
             list-style: none;
             gap: 2rem;
+            padding-top: 1rem;
         }
         
         nav ul li a {
@@ -136,6 +130,29 @@
             background-color: #4d80a2;
             transform: translateY(-3px);
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            text-align: center;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            font-weight: bold;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #4d80a2;
+            margin: 0;
+        }
+        
+        header h1::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background-color: #4d80a2;
         }
         
         /* Seções de conteúdo */
