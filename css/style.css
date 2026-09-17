@@ -5,6 +5,14 @@
             box-sizing: border-box;
             font-family: system-ui, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            scroll-margin-top: 90px;
+        }
         
         body {
             background-color: #f9f6f2;
@@ -29,9 +37,9 @@
             box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
             position: fixed;
             width: 100%;
-            height: 13%;
+            height: 80px;
             top: 0;
-            z-index: 1;
+            z-index: 100;
         }
 
         header div{
@@ -62,7 +70,8 @@
             color: #4d80a2;
         }
         
-        nav ul li:first-child a {
+        nav ul li a.active,
+        nav ul li a.active:hover {
             background-color: #4d80a2;
             color: white;
         }
@@ -86,7 +95,7 @@
         
         #inicio {
             width: auto;
-            height: 90vh;
+            height: 92vh;
             background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../img/fachada_2.jpg') no-repeat center center;
             background-size: cover;
             background-position: center;

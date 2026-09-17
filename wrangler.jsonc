@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "flct",
+  "name": "noisy-snowflake-895d",
   "compatibility_date": "2026-09-11",
   "observability": {
     "enabled": true
